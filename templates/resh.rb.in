@@ -15,7 +15,8 @@ class Resh < Formula
 
   def install
     libexec.install "resh", "resh_Resh.bundle", "rex-actions.lua"
-    bin.install_symlink libexec/"resh"
+    # Launch next to the SwiftPM resource bundle through a stable path.
+    (bin/"resh").write_env_script opt_libexec/"resh", {}
     # Existing installations load this file through a link to opt_libexec.
     (libexec/"resh.lua").write Utils.safe_popen_read(
       libexec/"resh", "print-rex-startup-lua", "--executable", HOMEBREW_PREFIX/"bin/resh"

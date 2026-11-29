@@ -9,13 +9,15 @@ class Resh < Formula
     sha256 "fca2f9a6b1f4dda249ac3802285a67c56395415b4f8063d838e31f46d68314e1"
   end
   version "0.1.8"
+  revision 1
   license "MIT"
 
   depends_on macos: :sequoia
 
   def install
     libexec.install "resh", "resh_Resh.bundle", "rex-actions.lua"
-    bin.install_symlink libexec/"resh"
+    # Launch next to the SwiftPM resource bundle through a stable path.
+    (bin/"resh").write_env_script opt_libexec/"resh", {}
     # Existing installations load this file through a link to opt_libexec.
     (libexec/"resh.lua").write Utils.safe_popen_read(
       libexec/"resh", "print-rex-startup-lua", "--executable", HOMEBREW_PREFIX/"bin/resh"
