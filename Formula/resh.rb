@@ -9,8 +9,8 @@ class Resh < Formula
     sha256 "fca2f9a6b1f4dda249ac3802285a67c56395415b4f8063d838e31f46d68314e1"
   end
   version "0.1.8"
-  revision 1
   license "MIT"
+  revision 1
 
   depends_on macos: :sequoia
 
