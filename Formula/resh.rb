@@ -28,7 +28,7 @@ class Resh < Formula
       To complete the installation, run:
         resh setup
 
-      Make sure Remote Control is enabled in Rex Settings → Rex Server.
+      Make sure Remote Control is enabled in Rex Settings → General → Client Info.
     EOS
   end
 
