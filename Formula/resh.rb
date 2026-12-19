@@ -2,13 +2,13 @@ class Resh < Formula
   desc "Native macOS project launcher for Rex"
   homepage "https://github.com/CruelAddict/resh"
   if Hardware::CPU.arm?
-    url "https://github.com/CruelAddict/resh/releases/download/v0.1.9/resh-macos-arm64.tar.gz"
-    sha256 "ff465aa6f23c96a0d20305be965bcd15aaaa0fe170b4888ead012fd4a142c2d7"
+    url "https://github.com/CruelAddict/resh/releases/download/v0.1.10/resh-macos-arm64.tar.gz"
+    sha256 "f4dd4ca2f70abf970513fa038dffb65bf8eee566a14693336af0e5f4bf089a77"
   else
-    url "https://github.com/CruelAddict/resh/releases/download/v0.1.9/resh-macos-x86_64.tar.gz"
-    sha256 "24fd9b75cc6fdc9f18d8c20d57cf7eaca9e90a0cb97a7b69aed20c53fa64e6ca"
+    url "https://github.com/CruelAddict/resh/releases/download/v0.1.10/resh-macos-x86_64.tar.gz"
+    sha256 "dc841579c32aa1c56e2ff63617da2a96d74f01a92394a2743331277910a9161b"
   end
-  version "0.1.9"
+  version "0.1.10"
   license "MIT"
 
   depends_on macos: :sequoia
